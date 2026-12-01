@@ -60,6 +60,10 @@ The site keeps the main focus on 10-12 Ballow Road while linking nearby but sepa
 - Point Lookout and possible Amity sand-sport sites after site-by-site vetting.
 - Film club, outdoor cinema and grant-readiness pathways.
 
+## Current connected projects
+
+The [Sandy Sports Club](https://github.com/auraofintelligence/Sandy-Sports-Club) clubhouse implementation and the [Ready SET Co-op participation site](https://ready-setco.auraofintelligence.workers.dev/) are now separate developing systems. This hub remains a place-specific concept, not the club's approved venue or the cooperative's property. The earlier 9 Ballow Road Trust Hub material is historical planning, not current tenure or operator confirmation. Keep the venue evidence and authority decisions separate.
+
 ## Site map
 
 - `index.html` - public doorway and concept summary.
